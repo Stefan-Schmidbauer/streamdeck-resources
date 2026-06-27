@@ -30,16 +30,16 @@
      inkscape:window-y="0"
      inkscape:window-maximized="1"
      inkscape:current-layer="svg10" />
-  <!-- Weißer Hintergrund -->
-  <rect
-     width="24"
-     height="24"
-     fill="white"
+  <!-- Blauer Kreis-Hintergrund -->
+  <circle
+     cx="12"
+     cy="12"
+     r="11"
+     fill="#3498db"
      id="rect2" />
-  <!-- Lautsprecher -->
-  <path
-     d="m 7,9 v 6 h 4 l 5,5 V 4 l -5,5 z"
-     fill="#333333"
-     id="path4" />
-  <!-- Durchgestrichene Linie (X) -->
+  <g transform="translate(3.6,3.6) scale(0.7)">
+    <!-- Lautsprecher: Gehaeuse + Schalltrichter (eigene Form) -->
+    <rect x="3" y="9" width="6" height="6" rx="1" fill="#333333"/>
+    <polygon points="8,9 12,5 12,19 8,15" fill="#333333"/>
+  </g>
 </svg>

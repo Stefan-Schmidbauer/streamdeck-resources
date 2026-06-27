@@ -1,10 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-  <!-- Weißer Hintergrund -->
-  <rect width="24" height="24" fill="white"/>
-  
-  <!-- Lautsprecher -->
-  <path d="M3 9v6h4l5 5V4L7 9H3z" fill="#333"/>
-  
-  <!-- Plus Symbol -->
-  <path d="M18 13h-2v-2h2V9h2v2h2v2h-2v2h-2v-2z" fill="#333"/>
+  <!-- Blauer Kreis-Hintergrund -->
+  <circle cx="12" cy="12" r="11" fill="#3498db"/>
+
+  <g transform="translate(3.6,3.6) scale(0.7)">
+    <!-- Lautsprecher: Gehaeuse + Schalltrichter (eigene Form) -->
+    <rect x="3" y="9" width="6" height="6" rx="1" fill="#333"/>
+    <polygon points="8,9 12,5 12,19 8,15" fill="#333"/>
+
+    <!-- Plus Symbol -->
+    <path d="M18 13h-2v-2h2V9h2v2h2v2h-2v2h-2v-2z" fill="#333"/>
+  </g>
 </svg>

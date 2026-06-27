@@ -1,11 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-  <!-- Weißer Hintergrund -->
-  <rect width="24" height="24" fill="white"/>
-  
-  <!-- Lautsprecher -->
-  <path d="M3 9v6h4l5 5V4L7 9H3z" fill="#333"/>
-  
-  <!-- Schallwellen (3 Bögen für "laut") -->
-  <path d="M14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4-.91 7-4.49 7-8.77s-3-7.86-7-8.77z" fill="#333"/>
-  <path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z" fill="#333"/>
+  <!-- Blauer Kreis-Hintergrund -->
+  <circle cx="12" cy="12" r="11" fill="#3498db"/>
+
+  <g transform="translate(3.6,3.6) scale(0.7)">
+    <!-- Lautsprecher: Gehaeuse + Schalltrichter (eigene Form) -->
+    <rect x="3" y="9" width="6" height="6" rx="1" fill="#333"/>
+    <polygon points="8,9 12,5 12,19 8,15" fill="#333"/>
+
+    <!-- Schallwellen (2 Bögen für "laut", eigene Form) -->
+    <path d="M15,9 A4,4 0 0 1 15,15" stroke="#333" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+    <path d="M16,4 A11,11 0 0 1 16,20" stroke="#333" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+  </g>
 </svg>
