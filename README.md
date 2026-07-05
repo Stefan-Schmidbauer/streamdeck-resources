@@ -15,9 +15,12 @@ Icons for AI-assisted development workflows (Claude, Cursor, etc.) - number shor
 |------|-------|
 | <img src="ai-work/clear.svg" width="24" height="24" alt="clear"> | [clear.svg](ai-work/clear.svg) |
 | <img src="ai-work/compact.svg" width="24" height="24" alt="compact"> | [compact.svg](ai-work/compact.svg) |
+| <img src="ai-work/ctrl-c.svg" width="24" height="24" alt="ctrl-c"> | [ctrl-c.svg](ai-work/ctrl-c.svg) |
 | <img src="ai-work/cycle-mode.svg" width="24" height="24" alt="cycle-mode"> | [cycle-mode.svg](ai-work/cycle-mode.svg) |
 | <img src="ai-work/escape.svg" width="24" height="24" alt="escape"> | [escape.svg](ai-work/escape.svg) |
 | <img src="ai-work/exit.svg" width="24" height="24" alt="exit"> | [exit.svg](ai-work/exit.svg) |
+| <img src="ai-work/fast.svg" width="24" height="24" alt="fast"> | [fast.svg](ai-work/fast.svg) |
+| <img src="ai-work/memory.svg" width="24" height="24" alt="memory"> | [memory.svg](ai-work/memory.svg) |
 | <img src="ai-work/number-1.svg" width="24" height="24" alt="number-1"> | [number-1.svg](ai-work/number-1.svg) |
 | <img src="ai-work/number-2.svg" width="24" height="24" alt="number-2"> | [number-2.svg](ai-work/number-2.svg) |
 | <img src="ai-work/number-3.svg" width="24" height="24" alt="number-3"> | [number-3.svg](ai-work/number-3.svg) |
@@ -30,9 +33,11 @@ Icons for AI-assisted development workflows (Claude, Cursor, etc.) - number shor
 | <img src="ai-work/return-ctrl.svg" width="24" height="24" alt="return-ctrl"> | [return-ctrl.svg](ai-work/return-ctrl.svg) |
 | <img src="ai-work/return-shift.svg" width="24" height="24" alt="return-shift"> | [return-shift.svg](ai-work/return-shift.svg) |
 | <img src="ai-work/return.svg" width="24" height="24" alt="return"> | [return.svg](ai-work/return.svg) |
+| <img src="ai-work/review.svg" width="24" height="24" alt="review"> | [review.svg](ai-work/review.svg) |
 | <img src="ai-work/speech2text-return.svg" width="24" height="24" alt="speech2text-return"> | [speech2text-return.svg](ai-work/speech2text-return.svg) |
 | <img src="ai-work/speech2text.svg" width="24" height="24" alt="speech2text"> | [speech2text.svg](ai-work/speech2text.svg) |
 | <img src="ai-work/tell-what-to-do.svg" width="24" height="24" alt="tell-what-to-do"> | [tell-what-to-do.svg](ai-work/tell-what-to-do.svg) |
+| <img src="ai-work/usage.svg" width="24" height="24" alt="usage"> | [usage.svg](ai-work/usage.svg) |
 
 ### [presentation/](presentation/)
 Navigation controls and presentation-specific tools - workspace switching, slide navigation, break indicators.
