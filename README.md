@@ -11,6 +11,8 @@ All icons are provided as SVG files (72x72px viewBox) in modern flat design, opt
 ### [ai-work/](ai-work/)
 Icons for AI-assisted development workflows (Claude, Cursor, etc.) - number shortcuts, return variations, speech-to-text triggers, and prompt helpers.
 
+The speech-to-text icons come in variants per target: `speech2text` (generic), `speech2text-return` (dictate and send), `speech2text-vscode` ("Code" label, for dictation in VS Code) and `speech2text-voicesnip` ("VS" label, for [VoiceSnip](https://github.com/Stefan-Schmidbauer/voicesnip)).
+
 | Icon | Datei |
 |------|-------|
 | <img src="ai-work/clear.svg" width="24" height="24" alt="clear"> | [clear.svg](ai-work/clear.svg) |
@@ -35,6 +37,8 @@ Icons for AI-assisted development workflows (Claude, Cursor, etc.) - number shor
 | <img src="ai-work/return.svg" width="24" height="24" alt="return"> | [return.svg](ai-work/return.svg) |
 | <img src="ai-work/review.svg" width="24" height="24" alt="review"> | [review.svg](ai-work/review.svg) |
 | <img src="ai-work/speech2text-return.svg" width="24" height="24" alt="speech2text-return"> | [speech2text-return.svg](ai-work/speech2text-return.svg) |
+| <img src="ai-work/speech2text-voicesnip.svg" width="24" height="24" alt="speech2text-voicesnip"> | [speech2text-voicesnip.svg](ai-work/speech2text-voicesnip.svg) |
+| <img src="ai-work/speech2text-vscode.svg" width="24" height="24" alt="speech2text-vscode"> | [speech2text-vscode.svg](ai-work/speech2text-vscode.svg) |
 | <img src="ai-work/speech2text.svg" width="24" height="24" alt="speech2text"> | [speech2text.svg](ai-work/speech2text.svg) |
 | <img src="ai-work/tell-what-to-do.svg" width="24" height="24" alt="tell-what-to-do"> | [tell-what-to-do.svg](ai-work/tell-what-to-do.svg) |
 | <img src="ai-work/usage.svg" width="24" height="24" alt="usage"> | [usage.svg](ai-work/usage.svg) |

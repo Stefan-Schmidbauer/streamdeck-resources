@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="72" height="72" viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="36" cy="36" r="33" fill="#1E1E1E" stroke="#42A5F5" stroke-width="2.5"/>
+  <text x="36" y="39" font-family="Arial, sans-serif" font-size="27" font-weight="900" letter-spacing="-1" text-anchor="middle" fill="#42A5F5">VS</text>
+  <path d="M 14,49 C 21,42 29,42 36,49 C 43,56 51,56 58,49" stroke="#FF6B6B" stroke-width="3" stroke-linecap="round" fill="none"/>
+</svg>
