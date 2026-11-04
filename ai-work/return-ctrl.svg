@@ -32,14 +32,14 @@
      inkscape:window-y="0"
      inkscape:window-maximized="1"
      inkscape:current-layer="svg14" />
-  <!-- Amber Kreis-Hintergrund -->
+  <!-- Amber circle background -->
   <circle
      cx="36"
      cy="36"
      r="34"
      fill="#B45309"
      id="circle2" />
-  <!-- Return-Symbol -->
+  <!-- Return symbol -->
   <!-- "Ctrl" Text -->
   <g
      id="g25"
@@ -47,7 +47,7 @@
     <g
        transform="translate(21,20)"
        id="g10">
-      <!-- Vertikale Linie nach unten -->
+      <!-- Vertical line down -->
       <path
          d="m 24,6 v 8"
          stroke="#ffffff"
@@ -55,7 +55,7 @@
          stroke-linecap="round"
          fill="none"
          id="path4" />
-      <!-- Horizontale Linie nach links -->
+      <!-- Horizontal line to the left -->
       <path
          d="M 24,14 H 6"
          stroke="#ffffff"
@@ -63,7 +63,7 @@
          stroke-linecap="round"
          fill="none"
          id="path6" />
-      <!-- Pfeilspitze nach links -->
+      <!-- Arrowhead pointing left -->
       <path
          d="m 10,10 -4,4 4,4"
          stroke="#ffffff"

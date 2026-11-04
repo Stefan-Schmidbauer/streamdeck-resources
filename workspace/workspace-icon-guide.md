@@ -1,59 +1,59 @@
-# Workspace Icon Erstellungsanleitung
+# Workspace Icon Creation Guide
 
-Diese Anleitung zeigt, wie neue workspace icons im standardisierten Stil erstellt werden.
+This guide shows how to create new workspace icons in the standardized style.
 
 ## Standard Template
 
-Jedes workspace icon folgt dieser einheitlichen Struktur:
+Every workspace icon follows this uniform structure:
 
 ```svg
 <svg viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg">
-  <!-- Titelleiste (dunkelgrau) -->
+  <!-- Title bar (dark gray) -->
   <rect x="8" y="6" width="56" height="8" rx="3" fill="#34495e"/>
   <rect x="8" y="12" width="56" height="2" fill="#34495e"/>
   
-  <!-- Fensterbuttons (standard Farben, links positioniert) -->
+  <!-- Window buttons (standard colors, left-aligned) -->
   <circle cx="14" cy="10" r="1.5" fill="#f39c12"/>
   <circle cx="18" cy="10" r="1.5" fill="#2ecc71"/>
   <circle cx="22" cy="10" r="1.5" fill="#3498db"/>
   
-  <!-- HIER: Anwendungs-spezifischer Inhalt -->
-  <!-- [Platz für individuelle Elemente des workspace] -->
+  <!-- HERE: application-specific content -->
+  <!-- [space for the workspace's individual elements] -->
   
-  <!-- Äußerer Rahmen (IMMER als letztes Element!) -->
+  <!-- Outer frame (ALWAYS the last element!) -->
   <rect x="8" y="6" width="56" height="44" rx="3" fill="none" stroke="#ecf0f1" stroke-width="2"/>
 </svg>
 ```
 
-## Standardisierte Spezifikationen
+## Standardized Specifications
 
-### Rahmen & Layout
+### Frame & Layout
 - **ViewBox**: `0 0 72 72`
-- **Äußerer Rahmen**: Position `x="8" y="6"`, Größe `56x44px`
-- **Titelleiste**: Höhe 8px + 2px Separator
-- **Inhaltbereich**: `y="16"` bis `y="48"` (32px Höhe verfügbar)
+- **Outer frame**: position `x="8" y="6"`, size `56x44px`
+- **Title bar**: height 8px + 2px separator
+- **Content area**: `y="16"` to `y="48"` (32px of height available)
 
-### Farben (aus style guide)
-- **Rahmen**: `stroke="#ecf0f1" stroke-width="2"`
-- **Titelleiste**: `fill="#34495e"`
-- **Fensterbuttons**: Orange `#f39c12`, Grün `#2ecc71`, Blau `#3498db`
-- **Inhalte**: Nutze Farbpalette aus `icon-style-guide.md`
+### Colors (from the style guide)
+- **Frame**: `stroke="#ecf0f1" stroke-width="2"`
+- **Title bar**: `fill="#34495e"`
+- **Window buttons**: orange `#f39c12`, green `#2ecc71`, blue `#3498db`
+- **Content**: use the color palette from `../icon-style-guide-flat.md`
 
-### Fensterbuttons
+### Window Buttons
 - **Position**: `cx="14,18,22" cy="10" r="1.5"`
-- **Reihenfolge**: Orange, Grün, Blau (von links nach rechts)
+- **Order**: orange, green, blue (left to right)
 
-## Schritt-für-Schritt Anleitung
+## Step-by-Step Guide
 
-### 1. Template kopieren
-Beginne mit dem Standard-Template oben.
+### 1. Copy the template
+Start with the standard template above.
 
-### 2. Anwendungs-spezifischen Inhalt hinzufügen
-Zwischen den Fensterbuttons und dem äußeren Rahmen:
+### 2. Add application-specific content
+Between the window buttons and the outer frame:
 
-**Beispiele für verschiedene Workspace-Typen:**
+**Examples for different workspace types:**
 
-#### Terminal/Konsole
+#### Terminal/Console
 ```svg
 <text x="14" y="32" fill="#2ecc71" font-family="monospace" font-size="12" font-weight="bold">$</text>
 <rect x="22" y="26" width="18" height="2" fill="#ecf0f1"/>
@@ -74,7 +74,7 @@ Zwischen den Fensterbuttons und dem äußeren Rahmen:
 <line x1="36" y1="26" x2="36" y2="46" stroke="#3498db" stroke-width="1.5"/>
 ```
 
-#### Präsentation
+#### Presentation
 ```svg
 <rect x="14" y="26" width="44" height="26" rx="2" fill="#ecf0f1"/>
 <rect x="16" y="28" width="40" height="22" fill="#2c3e50"/>
@@ -82,39 +82,39 @@ Zwischen den Fensterbuttons und dem äußeren Rahmen:
 <rect x="34" y="52" width="4" height="2" fill="#ecf0f1"/>
 ```
 
-### 3. Design-Prinzipien befolgen
+### 3. Follow the design principles
 
-#### Proportionen
-- Nutze verfügbaren Platz effizient (16px bis 48px in y-Achse)
-- Halte symmetrische Abstände ein
-- Verwende gerundete Ecken (`rx="1"` bis `rx="3"`)
+#### Proportions
+- Use the available space efficiently (16px to 48px on the y-axis)
+- Keep spacing symmetrical
+- Use rounded corners (`rx="1"` to `rx="3"`)
 
-#### Farben strategisch einsetzen
-- **Hauptelemente**: `#ecf0f1` (helles Grau)
-- **Akzente**: `#3498db` (Blau), `#2ecc71` (Grün), `#f39c12` (Orange)
-- **Container**: `#2c3e50` (dunkel), `#34495e` (mittel)
+#### Use colors deliberately
+- **Main elements**: `#ecf0f1` (light gray)
+- **Accents**: `#3498db` (blue), `#2ecc71` (green), `#f39c12` (orange)
+- **Containers**: `#2c3e50` (dark), `#34495e` (medium)
 
-#### Erkennbare Symbole
-- Verwende charakteristische Elemente der Anwendung
-- Halte Details minimal aber aussagekräftig
-- Teste Lesbarkeit bei 72px Größe
+#### Recognizable symbols
+- Use characteristic elements of the application
+- Keep details minimal but meaningful
+- Test legibility at 72px
 
-### 4. Wichtige Reihenfolge beachten
-**CRITICAL**: Der äußere Rahmen muss IMMER das letzte Element sein:
+### 4. Mind the element order
+**CRITICAL**: the outer frame must ALWAYS be the last element:
 ```svg
 <rect x="8" y="6" width="56" height="44" rx="3" fill="none" stroke="#ecf0f1" stroke-width="2"/>
 ```
 
-### 5. Datei speichern
-- **Dateiname**: `workspace_[anwendung].svg`
-- **Erst speichern als**: `workspace_[anwendung].svg.deleteme`
-- **Dann umbenennen zu**: `workspace_[anwendung].svg`
+### 5. Save the file
+- **File name**: `workspace_[application].svg`
+- **First save as**: `workspace_[application].svg.deleteme`
+- **Then rename to**: `workspace_[application].svg`
 
-## Beispiele für weitere Workspace-Typen
+## Examples for More Workspace Types
 
 ### Database Tool
 ```svg
-<!-- Cylinder für Database -->
+<!-- Database cylinder -->
 <ellipse cx="36" cy="28" rx="12" ry="4" fill="#3498db"/>
 <rect x="24" y="28" width="24" height="16" fill="#3498db"/>
 <ellipse cx="36" cy="44" rx="12" ry="4" fill="#2ecc71"/>
@@ -143,12 +143,12 @@ Zwischen den Fensterbuttons und dem äußeren Rahmen:
 <rect x="36" y="32" width="8" height="8" fill="#f39c12"/>
 ```
 
-## Qualitätsprüfung
+## Quality Check
 
-Vor dem Finalisieren prüfen:
-- ✅ Rahmen ist letztes Element in SVG
-- ✅ Farben entsprechen style guide
-- ✅ ViewBox ist 72x72px
-- ✅ Proportionen sind ausgewogen
-- ✅ Icon ist bei 72px gut erkennbar
-- ✅ Dateiname folgt Konvention: `workspace_[name].svg`
+Check before finalizing:
+- ✅ Frame is the last element in the SVG
+- ✅ Colors match the style guide
+- ✅ ViewBox is 72x72px
+- ✅ Proportions are balanced
+- ✅ Icon is clearly recognizable at 72px
+- ✅ File name follows the convention: `workspace_[name].svg`

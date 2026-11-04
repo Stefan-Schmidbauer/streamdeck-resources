@@ -30,12 +30,12 @@
      inkscape:window-x="1378"
      inkscape:window-y="130"
      inkscape:window-maximized="0"
-     inkscape:current-layer="svg14" /><!-- Grüner Kreis-Hintergrund --><circle
+     inkscape:current-layer="svg14" /><!-- Green circle background --><circle
      cx="36"
      cy="36"
      r="34"
      fill="#10B981"
-     id="circle2" /><!-- Kreispfeil (330° - nur 30° Lücke, zentriert) --><!-- Pfeilspitze nach rechts --><path
+     id="circle2" /><!-- Circular arrow (330° - only a 30° gap, centered) --><!-- Arrowhead pointing right --><path
      d="m 18.566292,14.357831 5.836301,0 v 5.763378"
      stroke="#ffffff"
      stroke-width="3"
@@ -43,7 +43,7 @@
      stroke-linejoin="round"
      fill="none"
      id="path6"
-     sodipodi:nodetypes="ccc" /><!-- "Mode" Text in der Mitte --><text
+     sodipodi:nodetypes="ccc" /><!-- "Mode" text in the center --><text
      x="35.725372"
      y="42.000862"
      font-family="Arial, sans-serif"

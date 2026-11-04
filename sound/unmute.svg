@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-  <!-- Blauer Kreis-Hintergrund -->
+  <!-- Blue circle background -->
   <circle cx="12" cy="12" r="11" fill="#3498db"/>
 
   <g transform="translate(3.6,3.6) scale(0.7)">
-    <!-- Lautsprecher: Gehaeuse + Schalltrichter (eigene Form) -->
+    <!-- Speaker: body + cone (custom shape) -->
     <rect x="3" y="9" width="6" height="6" rx="1" fill="#333"/>
     <polygon points="8,9 12,5 12,19 8,15" fill="#333"/>
 
-    <!-- Schallwellen (2 Bögen für "laut", eigene Form) -->
+    <!-- Sound waves (2 arcs for "loud", custom shape) -->
     <path d="M15,9 A4,4 0 0 1 15,15" stroke="#333" stroke-width="1.8" stroke-linecap="round" fill="none"/>
     <path d="M16,4 A11,11 0 0 1 16,20" stroke="#333" stroke-width="1.8" stroke-linecap="round" fill="none"/>
   </g>

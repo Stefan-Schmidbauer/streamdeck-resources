@@ -30,7 +30,7 @@
      inkscape:window-y="0"
      inkscape:window-maximized="1"
      inkscape:current-layer="svg10" />
-  <!-- Blauer Kreis-Hintergrund -->
+  <!-- Blue circle background -->
   <circle
      cx="12"
      cy="12"
@@ -38,7 +38,7 @@
      fill="#3498db"
      id="rect2" />
   <g transform="translate(3.6,3.6) scale(0.7)">
-    <!-- Lautsprecher: Gehaeuse + Schalltrichter (eigene Form) -->
+    <!-- Speaker: body + cone (custom shape) -->
     <rect x="3" y="9" width="6" height="6" rx="1" fill="#333333"/>
     <polygon points="8,9 12,5 12,19 8,15" fill="#333333"/>
   </g>

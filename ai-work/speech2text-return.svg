@@ -32,15 +32,15 @@
      inkscape:window-y="288"
      inkscape:window-maximized="0"
      inkscape:current-layer="svg390" />
-  <!-- Dunklerer blauer Kreis-Hintergrund -->
+  <!-- Darker blue circle background -->
   <circle
      cx="36"
      cy="36"
      r="34"
      fill="#1D4ED8"
      id="circle372" />
-  <!-- Sinuswelle (kompakter) -->
-  <!-- Pfeil -->
+  <!-- Sine wave (more compact) -->
+  <!-- Arrow -->
   <!-- "Aa" Text -->
   <g
      id="g134"
@@ -81,14 +81,14 @@
        fill="#ffffff"
        id="text380">Aa</text>
   </g>
-  <!-- Return-Symbol (zentriert, ohne oberen Balken) -->
+  <!-- Return symbol (centered, without top bar) -->
   <g
      id="g440"
      transform="translate(-1,4)">
     <g
        transform="translate(26,38)"
        id="g388">
-      <!-- Vertikale Linie nach unten -->
+      <!-- Vertical line down -->
       <path
          d="m 18,6 v 4"
          stroke="#ffffff"
@@ -97,7 +97,7 @@
          fill="none"
          id="path382"
          sodipodi:nodetypes="cc" />
-      <!-- Horizontale Linie nach links -->
+      <!-- Horizontal line to the left -->
       <path
          d="M 18,10 H 4"
          stroke="#ffffff"
@@ -105,7 +105,7 @@
          stroke-linecap="round"
          fill="none"
          id="path384" />
-      <!-- Pfeilspitze nach links -->
+      <!-- Arrowhead pointing left -->
       <path
          d="m 7,7 -3,3 3,3"
          stroke="#ffffff"

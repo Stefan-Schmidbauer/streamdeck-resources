@@ -30,7 +30,7 @@
      inkscape:window-y="0"
      inkscape:window-maximized="1"
      inkscape:current-layer="svg48" />
-  <!-- Titelleiste (dunkelgrau) -->
+  <!-- Title bar (dark gray) -->
   <rect
      x="8"
      y="6"
@@ -46,7 +46,7 @@
      height="2"
      fill="#34495e"
      id="rect4" />
-  <!-- Fensterbuttons (standard Farben, links positioniert) -->
+  <!-- Window buttons (standard colors, left-aligned) -->
   <circle
      cx="14"
      cy="10"
@@ -191,7 +191,7 @@
      font-family="monospace"
      font-size="6"
      id="text44">feature</text>
-  <!-- Äußerer Rahmen (IMMER als letztes Element!) -->
+  <!-- Outer frame (ALWAYS the last element!) -->
   <rect
      x="8"
      y="6"

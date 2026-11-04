@@ -32,21 +32,21 @@
      inkscape:window-y="0"
      inkscape:window-maximized="1"
      inkscape:current-layer="svg366" />
-  <!-- Orange Kreis-Hintergrund -->
+  <!-- Orange circle background -->
   <circle
      cx="36"
      cy="36"
      r="34"
      fill="#EA580C"
      id="circle356" />
-  <!-- Return-Symbol (größer, zentriert) -->
+  <!-- Return symbol (larger, centered) -->
   <g
      id="g118"
      transform="translate(1)">
     <g
        transform="translate(20,24)"
        id="g364">
-      <!-- Vertikale Linie nach unten (kürzer oben) -->
+      <!-- Vertical line down (shorter at the top) -->
       <path
          d="m 24,6 v 8"
          stroke="#ffffff"
@@ -55,7 +55,7 @@
          fill="none"
          id="path358"
          sodipodi:nodetypes="cc" />
-      <!-- Horizontale Linie nach links -->
+      <!-- Horizontal line to the left -->
       <path
          d="M 24,14 H 6"
          stroke="#ffffff"
@@ -63,7 +63,7 @@
          stroke-linecap="round"
          fill="none"
          id="path360" />
-      <!-- Pfeilspitze nach links -->
+      <!-- Arrowhead pointing left -->
       <path
          d="m 10,10 -4,4 4,4"
          stroke="#ffffff"

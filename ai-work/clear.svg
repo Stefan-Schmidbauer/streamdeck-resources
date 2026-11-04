@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg width="72" height="72" viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg">
-  <!-- Schiefergrauer Kreis-Hintergrund (Claude-Code-Befehl) -->
+  <!-- Slate gray circle background (Claude Code command) -->
   <circle cx="36" cy="36" r="34" fill="#475569"/>
 
   <!-- "/clear" Text -->

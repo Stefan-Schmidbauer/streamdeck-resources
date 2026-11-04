@@ -13,7 +13,7 @@ Icons for AI-assisted development workflows (Claude, Cursor, etc.) - number shor
 
 The speech-to-text icons come in variants per target: `speech2text` (generic), `speech2text-return` (dictate and send), `speech2text-vscode` ("Code" label, for dictation in VS Code) and `speech2text-voicesnip` ("VS" label, for [VoiceSnip](https://github.com/Stefan-Schmidbauer/voicesnip)).
 
-| Icon | Datei |
+| Icon | File |
 |------|-------|
 | <img src="ai-work/clear.svg" width="24" height="24" alt="clear"> | [clear.svg](ai-work/clear.svg) |
 | <img src="ai-work/compact.svg" width="24" height="24" alt="compact"> | [compact.svg](ai-work/compact.svg) |
@@ -46,7 +46,7 @@ The speech-to-text icons come in variants per target: `speech2text` (generic), `
 ### [presentation/](presentation/)
 Navigation controls and presentation-specific tools - workspace switching, slide navigation, break indicators.
 
-| Icon | Datei |
+| Icon | File |
 |------|-------|
 | <img src="presentation/navigation_first.svg" width="24" height="24" alt="navigation_first"> | [navigation_first.svg](presentation/navigation_first.svg) |
 | <img src="presentation/navigation_last.svg" width="24" height="24" alt="navigation_last"> | [navigation_last.svg](presentation/navigation_last.svg) |
@@ -59,7 +59,7 @@ Navigation controls and presentation-specific tools - workspace switching, slide
 ### [sound/](sound/)
 Audio control icons - mute/unmute, volume controls, microphone toggles, and sound settings.
 
-| Icon | Datei |
+| Icon | File |
 |------|-------|
 | <img src="sound/mic_off.svg" width="24" height="24" alt="mic_off"> | [mic_off.svg](sound/mic_off.svg) |
 | <img src="sound/mic_on.svg" width="24" height="24" alt="mic_on"> | [mic_on.svg](sound/mic_on.svg) |
@@ -73,7 +73,7 @@ Audio control icons - mute/unmute, volume controls, microphone toggles, and soun
 ### [system/](system/)
 System operations - screen resolution, window management, lock screen, hibernate, screen sharing.
 
-| Icon | Datei |
+| Icon | File |
 |------|-------|
 | <img src="system/browser_f11_kiosk_mode.svg" width="24" height="24" alt="browser_f11_kiosk_mode"> | [browser_f11_kiosk_mode.svg](system/browser_f11_kiosk_mode.svg) |
 | <img src="system/browser_f11_normal_mode.svg" width="24" height="24" alt="browser_f11_normal_mode"> | [browser_f11_normal_mode.svg](system/browser_f11_normal_mode.svg) |
@@ -88,9 +88,9 @@ System operations - screen resolution, window management, lock screen, hibernate
 | <img src="system/window_Alt+F10_toggle_symbol.svg" width="24" height="24" alt="window_Alt+F10_toggle_symbol"> | [window_Alt+F10_toggle_symbol.svg](system/window_Alt+F10_toggle_symbol.svg) |
 
 ### [workspace/](workspace/)
-Icons zum Wechseln zwischen Workspaces (virtuellen Desktops) anhand des dort laufenden Inhalts - Terminal, IDE, Browser, Präsentation und mehr. Siehe [workspace/workspace-icon-guide.md](workspace/workspace-icon-guide.md) zum Erstellen eigener Workspace-Icons.
+Icons for switching between workspaces (virtual desktops) by what runs on them - terminal, IDE, browser, presentation and more. See [workspace/workspace-icon-guide.md](workspace/workspace-icon-guide.md) for creating your own workspace icons.
 
-| Icon | Datei |
+| Icon | File |
 |------|-------|
 | <img src="workspace/workspace_browser.svg" width="24" height="24" alt="workspace_browser"> | [workspace_browser.svg](workspace/workspace_browser.svg) |
 | <img src="workspace/workspace_chat.svg" width="24" height="24" alt="workspace_chat"> | [workspace_chat.svg](workspace/workspace_chat.svg) |
@@ -108,7 +108,7 @@ Icons zum Wechseln zwischen Workspaces (virtuellen Desktops) anhand des dort lau
 ### [misc/](misc/)
 Organization and utility icons.
 
-| Icon | Datei |
+| Icon | File |
 |------|-------|
 | <img src="misc/orange-circle.svg" width="24" height="24" alt="orange-circle"> | [orange-circle.svg](misc/orange-circle.svg) |
 | <img src="misc/white-circle.svg" width="24" height="24" alt="white-circle"> | [white-circle.svg](misc/white-circle.svg) |
