@@ -111,6 +111,8 @@ Organization and utility icons.
 | Icon | File |
 |------|-------|
 | <img src="misc/orange-circle.svg" width="24" height="24" alt="orange-circle"> | [orange-circle.svg](misc/orange-circle.svg) |
+| <img src="misc/scan_app.svg" width="24" height="24" alt="scan_app"> | [scan_app.svg](misc/scan_app.svg) |
+| <img src="misc/scan_document.svg" width="24" height="24" alt="scan_document"> | [scan_document.svg](misc/scan_document.svg) |
 | <img src="misc/white-circle.svg" width="24" height="24" alt="white-circle"> | [white-circle.svg](misc/white-circle.svg) |
 
 ## Style

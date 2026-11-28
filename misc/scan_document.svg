@@ -1,0 +1,17 @@
+<svg viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg">
+  <!-- Document page with folded corner -->
+  <path d="M18 8 H44 L56 20 V62 A2 2 0 0 1 54 64 H18 A2 2 0 0 1 16 62 V10 A2 2 0 0 1 18 8 Z" fill="#2c3e50" stroke="#ecf0f1" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M44 8 V20 H56" fill="none" stroke="#ecf0f1" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- Text lines -->
+  <rect x="22" y="16" width="16" height="3" rx="1" fill="#ecf0f1"/>
+  <rect x="22" y="24" width="28" height="2" rx="1" fill="#ecf0f1"/>
+  <rect x="22" y="29" width="24" height="2" rx="1" fill="#ecf0f1"/>
+  <rect x="22" y="44" width="28" height="2" rx="1" fill="#ecf0f1"/>
+  <rect x="22" y="49" width="20" height="2" rx="1" fill="#ecf0f1"/>
+  <rect x="22" y="54" width="25" height="2" rx="1" fill="#ecf0f1"/>
+
+  <!-- Scan beam -->
+  <rect x="16" y="33" width="40" height="8" fill="#2ecc71" opacity="0.3"/>
+  <rect x="8" y="35.5" width="56" height="3" rx="1.5" fill="#2ecc71"/>
+</svg>
