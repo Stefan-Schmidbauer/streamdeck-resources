@@ -142,3 +142,5 @@ This project was created in collaboration with Claude (Anthropic) as co-author.
 ## License
 
 [MIT License](LICENSE) - applies to the code and to all icons and graphics in this repository.
+
+Private project, not part of any commercial offering; provided free of charge and as is, without warranty or support commitment.
